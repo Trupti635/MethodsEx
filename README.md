@@ -1,15 +1,14 @@
 # MethodsEx
 package com.methodsEx;
 
-public class Calculation {
-   int x;
-   int y;
-
-   public Calculation() {
+public class CalculationEx {
+   public CalculationEx() {
    }
 
-   public void add1() {
-      int sum = this.x + this.y;
-      System.out.println(" The sum of " + this.x + "isand " + this.y + " is " + sum);
+   public static void main(String[] args) {
+      Calculation c1 = new Calculation();
+      c1.x = 30;
+      c1.y = 50;
+      c1.add1();
    }
 }
